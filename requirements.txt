@@ -1,0 +1,11 @@
+python-dotenv
+langchain
+langchain-community
+pypdf
+pymupdf
+sentence-transformers
+pandas
+numpy
+scikit-learn
+openai
+langchain-openai
